@@ -135,7 +135,10 @@ The site for the software studio I run with a partner: bilingual, with the servi
 
 ![Plexativa site](https://github.com/user-attachments/assets/485726c8-2d99-482f-88a8-e123f9e15eb7)
 
-https://plexativa.vercel.app
+- Site: https://plexativa.vercel.app
+- Facebook: https://www.facebook.com/share/1AQDs7Mm22/
+- Instagram: https://www.instagram.com/plexativa
+- TikTok: https://www.tiktok.com/@plexativaa
 
 ### Plexativa Finance: the studio's numbers in one dashboard
 
